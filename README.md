@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there! I'm <a href="https://github.com/Ayushrawatcy009">Ayush Rawat</a> 👋</h1>
   
-  <h3> Freshman @ IIIT Una (CSE-CY) 🎓 </h3>
+  <h3> Sophomore @ IIIT Una (CSE-CY) 🎓 </h3>
 
   <p>
     I am passionate about <b>Cyber Security</b>, <b>Backend Development</b>, and <b>Data Structures & Algorithms</b>. 
@@ -24,7 +24,7 @@
 
 
 ###  About Me
--  I’m currently studying **Backend Development & Cybersecuritty**.
+-  I’m currently studying **Backend Development **.
 -  I’m currently learning ** DSA in C++**.
 -  I’m looking to collaborate on **Open Source Security Tools**.
 
